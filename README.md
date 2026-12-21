@@ -61,4 +61,8 @@ Examples:
 - 50M,4g,weak,2850,15,116,0.125,steady,0
 - 50M,wifi,strong,1200,6377,15746,0.405,buffering,1
 
+## License
 
+The software source code is licensed under [MITNC-1.0](LICENSE) starting with the relicensing commit. The README and research materials (`ABR_data/` and `constant_data/`) remain under the [MIT License](LICENSE-MIT).
+
+This change does not alter the MIT license for [the prior revision](https://github.com/GreenLv/Lumos/tree/9f48da1d050438c75483ed880afcba5c248c73ce) or previously distributed copies.
