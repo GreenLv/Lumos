@@ -63,4 +63,4 @@ Examples:
 
 ## License
 
-The source code, documentation, and research materials, including the traces in `ABR_data/` and `constant_data/`, are available under [MITNC-1.0](LICENSE) in this revision. Earlier MIT grants remain in effect: see the [original MIT revision](https://github.com/GreenLv/Lumos/tree/9f48da1d050438c75483ed880afcba5c248c73ce) and the [previous revision with MIT-licensed data](https://github.com/GreenLv/Lumos/tree/c25b2f26c60f6210cfbe1c588e4a3088173afe86). Third-party materials are not relicensed.
+The source code, documentation, and research materials, including the traces in `ABR_data/` and `constant_data/`, are available under [MITNC-1.0](LICENSE) in this revision. This change does not affect rights previously granted. Third-party materials are not relicensed.
