@@ -3,10 +3,9 @@ SPDX-License-Identifier: LicenseRef-MITNC-1.0
 
 Copyright (c) 2023 Gerui Lv
 
-Scope: This license applies to the project's software source code starting
-with the relicensing commit. It does not apply to the README or the research
-materials (ABR_data/ and constant_data/), which remain licensed under MIT; see LICENSE-MIT.
-Previously distributed versions retain their original MIT license.
+Scope: This license applies to the repository's source code, documentation,
+and research materials to the extent licensable by the copyright holder.
+Earlier MIT license grants are not revoked. Third-party terms are unchanged.
 
 Permission is hereby granted, free of charge, to any person or entity —
 EXCEPT any Excluded Party defined below — obtaining a copy of this
